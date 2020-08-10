@@ -2,6 +2,7 @@
 - id
 - name
 - color
+- context
 
 # guild_permission_tags
 - guild_id
