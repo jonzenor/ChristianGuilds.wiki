@@ -1,0 +1,1 @@
+[9 Things you can customize in laravel registration](https://laraveldaily.com/9-things-you-can-customize-in-laravel-registration/)
