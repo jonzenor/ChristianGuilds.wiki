@@ -1,2 +1,2 @@
-[[Database Schema]]
-[[Useful Links]]
+* [[Database Schema]]
+* [[Useful Links]]
