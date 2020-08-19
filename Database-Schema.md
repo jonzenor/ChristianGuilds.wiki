@@ -8,6 +8,16 @@
 - name
 - category
 
+# games
+- id
+- name
+- genre_id
+
+# game_genres
+- id
+- name
+- short_name
+
 # guild_permission_tags
 - guild_id
 - permission_tag_id
