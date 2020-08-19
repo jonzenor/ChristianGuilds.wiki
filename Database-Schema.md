@@ -1,11 +1,48 @@
+# contact_settings
+- user_id
+- topic
+- mode
+
+# contact_topics
+- id
+- name
+- category
+
+# guild_permission_tags
+- guild_id
+- permission_tag_id
+
+# login_securities
+- id
+- user_id
+- google2fa_enable
+- google2fa_secret
+
 # permission_tags
 - id
 - name
 - color
 - context (global, guild, community)
 
-# guild_permission_tags
-- guild_id
-- permission_tag_id
+# roles
+- id
+- name
+- color
+- context
+- context_id
 
 # users
+- id
+- name
+- email
+- email_verified_at
+- password
+
+# user_role
+- user_id
+- role_id
+
+# user_settings
+- id
+- user_id
+- pushover_key
