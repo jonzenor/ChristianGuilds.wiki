@@ -11,3 +11,5 @@ This is a quick list on how to add Games / Genres to the database during the dev
 The changes now have to go through an approval process (by Jon) and have to pass a code test. You do not need to do anything else here, but you can watch to make sure the code checks complete (usually takes 1-2 minutes) to make sure you didn't jack up any code.
 
 Only change the bottom portion of the file where the list of games/genres are. You only need to copy the one $genres[]/$games[] line, not the entire code section. Ask Jon if you have any questions.
+
+# Thank you so very much for helping fill in this data!
