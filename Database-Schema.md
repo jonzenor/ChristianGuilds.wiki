@@ -22,6 +22,17 @@
 - guild_id
 - permission_tag_id
 
+# guilds
+- id
+- name
+- game_id
+- owner_id
+
+# guild_members
+- guild_id
+- user_id
+- title
+
 # login_securities
 - id
 - user_id
