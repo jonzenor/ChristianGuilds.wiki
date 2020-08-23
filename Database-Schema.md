@@ -13,7 +13,7 @@
 - name
 - genre_id
 
-# game_genres
+# genres
 - id
 - name
 - short_name
