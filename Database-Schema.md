@@ -12,6 +12,7 @@
 - id
 - name
 - genre_id
+- status [pending | confirmed | rejected]
 
 # genres
 - id
