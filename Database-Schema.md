@@ -46,12 +46,23 @@
 - color
 - context (global, guild, community)
 
+# realms
+- id
+- name
+- game_id
+- type (PvE|PvP|Hardcore, etc)
+
 # roles
 - id
 - name
 - color
 - context
 - context_id
+
+# servers
+- id
+- realm_id
+- name
 
 # users
 - id
