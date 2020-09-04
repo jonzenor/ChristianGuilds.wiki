@@ -28,6 +28,7 @@
 - name
 - game_id
 - owner_id
+- server_id [nullable]
 
 # guild_members
 - guild_id
