@@ -29,7 +29,7 @@
 - game_id
 - owner_id
 - server_id [nullable]
-- server [nullable]
+- server_name [nullable]
 - info [nullable]
 
 # guild_members
