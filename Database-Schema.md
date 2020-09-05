@@ -43,6 +43,13 @@
 - google2fa_enable
 - google2fa_secret
 
+# page
+- id
+- guild_id
+- title
+- slug
+- content
+
 # permission_tags
 - id
 - name
