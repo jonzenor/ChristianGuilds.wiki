@@ -30,7 +30,6 @@
 - owner_id
 - server_id [nullable]
 - server_name [nullable]
-- info [nullable]
 
 # guild_members
 - guild_id
