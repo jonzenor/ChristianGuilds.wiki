@@ -41,6 +41,7 @@
 - owner_id
 - server_id [nullable]
 - server_name [nullable]
+- community_id [nullable]
 
 # guild_members
 - guild_id
