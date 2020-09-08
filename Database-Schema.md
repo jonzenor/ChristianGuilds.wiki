@@ -1,3 +1,14 @@
+# communities
+- id
+- name
+- description
+- owner_id
+
+# community_members
+- user_id
+- community_id
+- position
+
 # contact_settings
 - user_id
 - topic
