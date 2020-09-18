@@ -4,12 +4,6 @@
 - description
 - owner_id
 
-# community_guild_invites
-- id
-- code
-- community_id
-- guild_id
-
 # community_members
 - user_id
 - community_id
@@ -53,6 +47,12 @@
 - guild_id
 - user_id
 - title
+
+# guild_invites
+- id
+- code
+- community_id
+- guild_id
 
 # login_securities
 - id
