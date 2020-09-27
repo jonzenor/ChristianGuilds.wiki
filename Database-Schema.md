@@ -3,6 +3,7 @@
 - name
 - description
 - owner_id
+- role_type [ simple | advanced ]
 
 # community_members
 - user_id
@@ -42,6 +43,7 @@
 - server_id [nullable]
 - server_name [nullable]
 - community_id [nullable]
+- role_type [ simple | advanced ]
 
 # guild_members
 - guild_id
