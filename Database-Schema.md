@@ -1,3 +1,11 @@
+# apps
+- id
+- org_id
+- org_type [ guild | community ]
+- title
+- visibility [ public | private ]
+- promotion_rank
+
 # communities
 - id
 - name
