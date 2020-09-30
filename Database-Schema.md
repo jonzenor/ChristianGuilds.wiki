@@ -83,6 +83,12 @@
 - color
 - context (global, guild, community)
 
+# questions
+- id
+- app_id
+- type [text | dropdown ]
+- text
+
 # realms
 - id
 - name
