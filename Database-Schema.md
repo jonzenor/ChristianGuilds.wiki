@@ -3,6 +3,7 @@
 - org_id
 - org_type [ guild | community ]
 - title
+- description
 - visibility [ public | private ]
 - promotion_rank
 
