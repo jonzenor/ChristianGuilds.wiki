@@ -1,3 +1,8 @@
+# answers
+- submission_id
+- question_id
+- text
+
 # apps
 - id
 - org_id
@@ -108,6 +113,13 @@
 - id
 - realm_id
 - name
+
+# submissions
+- id
+- app_id
+- user_id
+- name
+- status [pending | rejected | accepted]
 
 # users
 - id
