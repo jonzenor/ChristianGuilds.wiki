@@ -63,6 +63,7 @@
 - guild_id
 - user_id
 - title
+- position
 
 # guild_invites
 - id
